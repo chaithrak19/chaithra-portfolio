@@ -140,7 +140,7 @@ export default function Hero() {
           </button>
           
           <a
-            href="/chaithrak-cv-(2026-updated).pdf"
+            href="/chaithrak-cv-2026.pdf"
             download="Chaithra_K_Resume.pdf"
             className="w-full sm:w-auto px-8 py-3.5 rounded-xl border border-gray-300 dark:border-gray-800 hover:border-brand-primary/50 text-gray-800 dark:text-white font-semibold text-sm hover:bg-gray-50 dark:hover:bg-gray-900/50 hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 cursor-pointer flex items-center justify-center gap-2"
           >

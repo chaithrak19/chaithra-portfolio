@@ -77,7 +77,7 @@ export default function Contact() {
       icon: <FileText className="text-emerald-500" size={20} />,
       label: 'Curriculum Vitae',
       value: 'Chaithra_K_Resume.pdf',
-      href: '/chaithrak-cv-(2026-updated).pdf',
+      href: '/chaithrak-cv-2026.pdf',
       download: true,
       badge: 'Resume'
     }
