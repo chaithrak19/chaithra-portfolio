@@ -42,7 +42,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { icon: <Mail size={16} />, href: 'mailto:chaithra.dev@example.com', label: 'Email' },
+    { icon: <Mail size={16} />, href: 'mailto:chaithravalanja@gmail.com', label: 'Email' },
     { icon: <LinkedinIcon size={16} />, href: 'https://linkedin.com', label: 'LinkedIn' },
     { icon: <GithubIcon size={16} />, href: 'https://github.com', label: 'GitHub' }
   ];

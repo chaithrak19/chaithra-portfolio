@@ -55,8 +55,8 @@ export default function Contact() {
     {
       icon: <Mail className="text-purple-500" size={20} />,
       label: 'Email Me Directly',
-      value: 'chaithra.dev@example.com', // placeholder but realistic
-      href: 'mailto:chaithra.dev@example.com',
+      value: 'chaithravalanja@gmail.com', // placeholder but realistic
+      href: 'mailto:chaithravalanja@gmail.com',
       badge: 'Email'
     },
     {
