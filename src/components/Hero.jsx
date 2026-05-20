@@ -73,7 +73,7 @@ export default function Hero() {
   };
 
   return (
-    <section id="home" className="relative min-h-[90svh] flex items-center justify-center pt-24 pb-12 overflow-hidden px-6 lg:px-12">
+    <section id="home" className="relative min-h-[100svh] flex items-center justify-center pt-24 pb-16 sm:pb-24 overflow-hidden px-6 lg:px-12">
       {/* Background glow effects */}
       <div className="glow-blur bg-brand-primary w-72 h-72 top-1/4 left-1/4" />
       <div className="glow-blur bg-brand-secondary w-80 h-80 bottom-1/4 right-1/4" />
@@ -189,7 +189,7 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: [0, 1, 0] }}
           transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 cursor-pointer"
+          className="mt-8 flex flex-col items-center gap-1 cursor-pointer sm:absolute sm:bottom-8 sm:left-1/2 sm:mt-0 sm:-translate-x-1/2"
           onClick={() => scrollTo('about')}
         >
           <span className="text-[10px] uppercase tracking-widest text-gray-400 font-bold select-none">Scroll Down</span>
